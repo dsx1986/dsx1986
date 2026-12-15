@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="400" viewBox="0 0 1440 400" role="img" aria-labelledby="title desc">
+  <title id="title">Simon Dai, PhD | LLM inference and distributed systems</title>
+  <desc id="desc">An abstract causal attention pattern. Rows of colored tokens fan out to the right of the title.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#08111e"/><stop offset="1" stop-color="#0e2234"/></linearGradient>
+    <radialGradient id="shine"><stop stop-color="#1084a5" stop-opacity=".17"/><stop offset="1" stop-color="#1084a5" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sk" x1="0" x2="1" y1="0" y2=".1"><stop stop-color="#81a5ff"/><stop offset=".65" stop-color="#75e3f2"/><stop offset="1" stop-color="#cefa91"/></linearGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="30" height="30"><circle cx="5" cy="5" r="1.6" fill="#92bae0" opacity=".24"/></pattern>
+  </defs>
+  <rect width="1440" height="400" rx="25" fill="url(#ink)"/>
+  <ellipse cx="1065" cy="200" rx="465" ry="200" fill="url(#shine)"/>
+  <rect x="720" y="15" width="690" height="370" fill="url(#mesh)"/>
+  <g font-family="'DejaVu Sans', Arial, sans-serif">
+    <path d="M70 84h64" stroke="#c4f58d" stroke-width="6"/>
+    <text x="158" y="93" font-size="25" font-family="'DejaVu Sans Mono', monospace" letter-spacing="3" fill="#bfdbf3">DSX1986</text>
+    <text x="63" y="229" font-size="118" font-weight="700" letter-spacing="-6" fill="#f1f6ff">Simon Dai</text>
+    <text x="722" y="226" font-size="42" font-weight="600" fill="#c4f58d">PhD</text>
+    <text x="70" y="311" font-size="37" letter-spacing="-0.5" fill="#cbdeee">LLM inference · Distributed systems</text>
+  </g>
+  <g transform="translate(908 39)">
+    <g transform="translate(387 0)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(345 30)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.43"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(303 60)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.29"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.63"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(261 90)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.67"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.61"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.27"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(219 120)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.48"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.18"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.32"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.64"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(177 150)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.12"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.37"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.62"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.40"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.12"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(135 180)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.42"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.56"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.26"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.08"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.36"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.58"/>
+      <rect x="180" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(93 210)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.48"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.14"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.08"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.42"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.52"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.20"/>
+      <rect x="180" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.05"/>
+      <rect x="210" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(51 240)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.05"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.13"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#859efe" opacity="0.47"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.43"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.09"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.08"/>
+      <rect x="180" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.42"/>
+      <rect x="210" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.48"/>
+      <rect x="240" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(9 270)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.22"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.50"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#859efe" opacity="0.34"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.03"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.15"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.48"/>
+      <rect x="180" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.40"/>
+      <rect x="210" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.06"/>
+      <rect x="240" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.09"/>
+      <rect x="270" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+    <g transform="translate(-33 300)"><path d="M-12 10h-55" stroke="#77c0ec" stroke-width="1.5" opacity=".2"/>
+      <rect x="0" width="20" height="20" rx="4" fill="#859efe" opacity="0.52"/>
+      <rect x="30" width="20" height="20" rx="4" fill="#859efe" opacity="0.25"/>
+      <rect x="60" width="20" height="20" rx="4" fill="#859efe" opacity="0.02"/>
+      <rect x="90" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.25"/>
+      <rect x="120" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.52"/>
+      <rect x="150" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.32"/>
+      <rect x="180" width="20" height="20" rx="4" fill="#5bacf4" opacity="0.03"/>
+      <rect x="210" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.18"/>
+      <rect x="240" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.50"/>
+      <rect x="270" width="20" height="20" rx="4" fill="#5ee6df" opacity="0.39"/>
+      <rect x="300" width="20" height="20" rx="4" fill="#c4f58d" opacity="1"/>
+    </g>
+  </g>
+</svg>
