@@ -2,7 +2,7 @@
 
 I build on-device LLM services in **C++ with llama.cpp**. I tune batching and memory use across CPUs, GPUs and NPUs, then check whether the faster build still gives the right answers.
 
-[LinkedIn](https://www.linkedin.com/in/simondai1) · [Public repositories](https://github.com/dsx1986?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/simondai1) · [Original repositories](https://github.com/dsx1986?tab=repositories&type=source)
 
 ### Would you add another GPU?
 
@@ -12,15 +12,12 @@ A short form meets its deadline in isolation. What if it arrives behind a long P
 - **Quality** · Check accuracy separately, then count how many answers are both correct and on time.
 - **Cost** · Check the invoice. Freeing up capacity on a prepaid GPU doesn’t lower this month’s bill by itself.
 
-### Code, design & research
+### Selected work
 
-[**Candidate matching**](https://github.com/dsx1986/candidate_matching/blob/main/matching.py) · Python  
-A small FastAPI service that ranks text matches using TF-IDF and cosine similarity.
+[**option-kernel**](https://github.com/dsx1986/option-kernel) · Python  
+Deterministic safety kernel, A–G risk gate engine, Black-Scholes scenario stress & replay harness, and strict-schema LLM boundaries for US equity options.
 
-[**Diogenes AI Factory**](https://github.com/dsx1986/diogenesaifactory/blob/main/docs/design.md) · Architecture notes  
-A design for passing work between software agents and tracking retries.
-
-[**Surface effects in ZnO nanowires**](https://people.bu.edu/parkhs/Papers/daiJMPS2013.pdf#page=2) · Computational mechanics  
+[**Surface effects in ZnO nanowires**](https://people.bu.edu/parkhs/Papers/daiJMPS2013.pdf) · *Journal of the Mechanics and Physics of Solids* (2013)  
 Harold S. Park and I used molecular dynamics to study how a nanowire’s surface affects its piezoelectric response.
 
 ---
